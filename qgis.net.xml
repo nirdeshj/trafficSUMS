@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-01-12T22:16:44.148373+05:45 by Eclipse SUMO netedit 1.25.0
+<neteditConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/neteditConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="C:\Users\nirde\Downloads\test\qgistosumo\qgis.net.xml"/>
+    </input>
+
+    <output>
+        <output-file value="C:\Users\nirde\Downloads\test\qgistosumo\qgis.net.xml"/>
+    </output>
+
+    <processing>
+        <offset.disable-normalization value="true"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+    <netedit>
+        <new-network value="false"/>
+    </netedit>
+
+</neteditConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="-7.94,-20.12,-5.67,-18.49" origBoundary="10000000000.00,10000000000.00,-10000000000.00,-10000000000.00" projParameter="!"/>
+
+    <edge id="E0" from="J2" to="J3" priority="-1">
+        <lane id="E0_0" index="0" speed="13.89" length="2.79" shape="-4.74,-18.82 -7.01,-17.19"/>
+    </edge>
+
+    <junction id="J2" type="dead_end" x="-5.67" y="-20.12" incLanes="" intLanes="" shape="-5.67,-20.12 -3.80,-17.52"/>
+    <junction id="J3" type="dead_end" x="-7.94" y="-18.49" incLanes="E0_0" intLanes="" shape="-6.07,-15.89 -7.94,-18.49"/>
+
+</net>
